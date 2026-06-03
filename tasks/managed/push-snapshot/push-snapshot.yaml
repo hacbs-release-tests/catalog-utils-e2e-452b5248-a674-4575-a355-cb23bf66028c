@@ -129,7 +129,7 @@ spec:
         - name: caCertPath
           value: $(params.caCertPath)
     - name: push-snapshot
-      image: quay.io/konflux-ci/release-service-utils@sha256:3cb03b14ac9d90ff27070036ce2b50712e65aa285daeb28852254a745bb25dfc
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:b6c8fac2de3df49dc19a88a2c5aeb1044c039d0a4aa7f97f77e662435293d2e2
       computeResources:
         limits:
           memory: 1Gi
